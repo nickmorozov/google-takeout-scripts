@@ -12,4 +12,3 @@ Scripts used to process Google Takeout exports. All Python scripts use stdlib on
 | `merge_photos.py` | Merge photo directories (error on conflict) |
 | `merge_overwrite_photos.py` | Merge photo directories (overwrite on conflict) |
 | `move_files.py` | Flatten files from subdirectories into current dir |
-| `sanitize_names.py` | Replace non-alphanumeric characters in filenames with underscores |
